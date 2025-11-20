@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .hal1 {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        min-height: 100vh;
+        background-image: url("bg.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        z-index: 0;
+      }
+
+      .awal1 {
+        font-size: 74px;
+        position: absolute;
+        left: 180px;
+        bottom: 150px;
+        line-height: 0.4;
+      }
+      .awal1 img {
+        width: 500px;
+        height: auto;
+      }
+
+      .kiri {
+        position: absolute;
+        right: 150px;
+        bottom: 10px;
+      }
+      .kiri img {
+        width: 300px;
+        height: auto;
+        max-width: 100vw;
+        display: block;
+      }
+
+      .brush {
+        position: absolute;
+        left: 20px;
+        bottom: 1px;
+      }
+      
+      /* START: CSS untuk Contact di Halaman 1 */
+      .contact-hal1 {
+        position: absolute;
+        left: 50px;
+        bottom: 50px;
+        color: #ffffff; 
+        font-size: 16px;
+        z-index: 10;
+        text-shadow: 0 0 5px rgba(0, 0, 0, 0.5); 
+      }
+      .contact-hal1 h3 {
+          margin-bottom: 5px;
+      }
+      .contact-hal1 p {
+        margin: 5px 0;
+        display: flex;
+        align-items: center;
+      }
+      .contact-hal1 p i {
+          margin-right: 10px; 
+          font-size: 20px; 
+      }
+      /* END: CSS untuk Contact di Halaman 1 */
+
+
+      .hal2 {
+        position: relative;
+        width: 100%;
+        min-height: 100vh;
+        background: #000000;
+        color: #ffffff;
+        overflow: hidden;
+      }
+      
+      .hal2 .kiri {
+        position: absolute;
+        left: 10px;
+        top: 1px;
+      }
+      .hal2 .kiri img {
+        width: 120px;
+        height: auto;
+        max-width: 100vw;
+        display: block;
+      }
+      .hal2 .content {
+        position: absolute;
+        right: 100px;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        align-items: flex-start;
+        gap: 40px; 
+      }
+
+      .hal2 .title {
+        font-size: 50px;
+        font-weight: bold;
+        color: #ff9900;
+        margin: 0; 
+        line-height: 1;
+      }
+
+      .hal2 .menu {
+        list-style: none;
+        margin: 0; 
+        padding: 0;
+        font-size: 18px;
+        line-height: 1.8;
+      }
+
+      .hal2 .menu li {
+        color: #ffffff;
+      }
+      .hal2 .menu .number {
+        color: #ff9900;
+        margin-right: 10px;
+        font-weight: bold;
+      }
+      .hal2 .footer1 {
+        position: absolute;
+        bottom: 1px;
+        left: 20px;
+        font-size: 18px;
+      }
+      .hal2::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        background: linear-gradient(to top, #f18f01, transparent);
+      }
+
+      .hal3 {
+        position: relative;
+        width: 100%;
+        min-height: 100vh;
+        background: #000000;
+        color: #ffffff;
+        overflow: hidden;
+      }
+      .hal3 .kiri {
+        position: absolute;
+        left: 10px;
+        top: 1px;
+      }
+      .hal3 .kiri img {
+        width: 120px;
+        height: auto;
+        max-width: 100vw;
+        display: block;
+      
+      }
+      .hal3 .content {
+        position: absolute;
+        top: 50%; 	
+        left: 50%; 
+        transform: translate(-50%, -50%);
+        display: flex;
+        align-items: center; 	 
+        justify-content: center;
+        gap: 5px; 	 	 	
+        width: 90%; 	
+        
+      }
+
+
+      .hal3 .title {
+        font-size: 74px;
+        font-weight: bold;
+        line-height: 0.9;
+        margin: 0;
+        color: #ff9900;
+        text-align: center;
+        margin-left: 100px;
+        margin-bottom: 20px;
+      }
+
+      .hal3 .title:nth-child(2) {
+        color: #ffffff; 
+      }
+
+      .hal3 .tnya {
+        width: 220px; 
+        height: auto;
+        display: block;
+        margin-bottom: -180px; 
+        margin-right: auto;
+      }
+
+      .hal3 .keterangan {
+        text-align: left; 	
+        font-size: 17px;
+        line-height: 1.2;
+        color: #ffffff;
+        max-width: 500px; 
+        margin-left: 200px;
+        margin-bottom: 10px;
+
+      }
+
+      .hal3 .keterangan .highlight {
+        color: #ff9900;
+        font-weight: bold;
+      }
+
+
+      .footer1 {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        font-size: 18px;
+      }
+
+      .footer11 {
+        position: absolute;
+        bottom: 30px;
+        left: 20px;
+        font-size: 18px;
+      }
+      
+      .hal3::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        background: linear-gradient(to top, #f18f01, transparent);
+      }
+      
+      /* START: Custom styles for "Who We Are" (Halaman 3) */
+      .hal3:nth-of-type(1) .content .text-block .title:first-child {
+        margin-right: -67px;
+        margin-bottom: 20px; 
+      }
+
+      .hal3:nth-of-type(1) .content .text-block .title:nth-child(2) {
+        margin-top: -25px;
+        margin-right: -60px;
+      }
+      /* END: Custom styles for "Who We Are" */
+      
+      
+      /* START: CSS untuk halaman "Who Choose Us" (Halaman 4) */
+      /* Menyesuaikan judul */
+      .hal3 .content .text-block .title:nth-child(1) { /* Who */
+        color: #ff9900; 
+        font-size: 81px;
+        line-height: 0.85;
+        text-align: right;
+        margin-right: 15px; 
+        margin-bottom: 10px;
+      }
+
+      .hal3 .content .text-block .title:nth-child(2) { /* Choose */
+        color: #ffffff; 
+        font-size: 81px;
+        line-height: 0.85;
+        text-align: right;
+        margin-right: -40px; 
+        margin-bottom: 15px;
+      }
+      
+      .hal3 .content .text-block .title:nth-child(3) { /* Us */
+        color: #ff9900; 
+        font-size: 81px;
+        line-height: 0.85;
+        text-align: right;
+        margin-right: -40px; 
+
+      }
+
+      /* Menyesuaikan Tanda Tanya */
+      .hal3 .content .tnya2 {
+        width: 220px;
+        height: auto;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: -15px;
+      }
+
+      /* Container dan List */
+      .hal3 .content .list-container {
+        max-width: 500px;
+        margin-left: 50px; 
+        padding-top: 50px;
+      }
+
+      .hal3 .content .list-choose {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .hal3 .content .list-choose li {
+        position: relative;
+        padding-left: 20px;
+        margin-bottom: 15px;
+      }
+
+      .hal3 .content .list-choose li::before {
+        content: "\2022"; 
+        color: #ff9900; 
+        font-size: 25px;
+        position: absolute;
+        left: 0;
+        top: -5px;
+      }
+      /* END: CSS untuk halaman "Who Choose Us" */
+
+      /* START: CSS untuk halaman "Our Service" (Halaman 5/hal4 baru) */
+      .hal4 {
+        position: relative;
+        width: 100%;
+        min-height: 100vh;
+        background: #f18f01; 
+        color: #ffffff;
+        overflow: hidden;
+      }
+
+      .hal4 .kiri {
+        position: absolute;
+        left: 10px;
+        top: 1px;
+      }
+      .hal4 .kiri img {
+        width: 120px;
+        height: auto;
+        max-width: 100vw;
+        display: block;
+      }
+
+      .hal4 .content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        justify-content: center;
+        gap: 30px; 
+        width: 90%;
+        padding-top: 50px;
+      }
+
+      .hal4 .title-container {
+        position: absolute;
+        top: 20px; 
+        right: -250px;
+        transform-origin: 0 0;
+        transform: rotate(90deg);
+        white-space: nowrap;
+        font-size: 40px;
+        font-weight: bold;
+        color: #000000;
+        padding-right: 50px;
+      }
+
+      .hal4 .service-card {
+        background: rgba(255, 255, 255, 0.9);
+        color: #000000;
+        border-radius: 20px;
+        padding: 20px;
+        width: 200px;
+        text-align: center;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        min-height: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition: all 0.3s ease; 
+        cursor: pointer; 
+      }
+      
+      .hal4 .service-card:hover {
+        box-shadow: 0 15px 30px rgba(255, 255, 255, 0.5), 
+                    0 10px 20px rgba(0, 0, 0, 0.3); 
+        transform: translateY(-5px); 
+      }
+      
+      .hal4 .service-card img {
+        width: 100%;
+        height: auto;
+        max-width: 150px;
+        margin-bottom: 20px;
+      }
+      
+      .hal4 .service-card ul {
+        list-style: none;
+        padding: 0;
+        text-align: left;
+        font-size: 14px;
+        margin-top: 0;
+      }
+
+      .hal4 .service-card ul li {
+        position: relative;
+        padding-left: 15px;
+        margin-bottom: 5px;
+      }
+
+      .hal4 .service-card ul li::before {
+        content: "\2022";
+        color: #f18f01; 
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+      }
+
+      .hal4 .footer1 {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        font-size: 18px;
+        color: #ffffff;
+      }
+      /* END: CSS untuk halaman "Our Service" */
+      
+    </style>
+  </head>
+  <body>
+    <div class="hal1">
+      <div class="awal1">
+        <img src="cp.png" alt="" />
+        <img src="brush.png" alt="" class="brush" />
+      </div>
+      <div class="kiri">
+        <img src="spn.png" alt="" />
+      </div>
+
+      <div class="contact-hal1">
+        <h3>Contact Us</h3>
+        <p class="instagram"><i class="fa fa-instagram" aria-hidden="true"></i> sopansantun.co</p>
+        <p class="whatsapp"><i class="fa fa-whatsapp" aria-hidden="true"></i> 08993116821</p>
+      </div>
+    </div>
+
+    <div class="hal2">
+      <div class="kiri">
+        <img src="spn.png" alt="" />
+      </div>
+      <div class="content">
+        <h1 class="title">Index</h1>
+        <ul class="menu">
+          <li><span class="number">1</span> Who we are ?</li>
+          <li><span class="number">2</span> Why Choose us?</li>
+          <li><span class="number">3</span> Our Service</li>
+          
+          <li><span class="number">4</span> Contact us</li>
+        </ul>
+      </div>
+      <p class="footer11">sopansantun.co</p>
+    </div>
+
+    <div class="hal3">
+      <div class="kiri">
+        <img src="spn.png" alt="" />
+      </div>
+      <div class="content">
+        <div class="text-block">
+          <h1 class="title">Who</h1>
+          <h1 class="title">We Are</h1>
+        </div>
+
+        <div style="position: relative; display: inline-block;">
+          <img src="tnya.png" class="tnya" alt="" />
+          <p class="keterangan">
+            <span class="highlight">tatakrama</span> adalah salah satu brand dari
+            PT. Madex Indonesia yang bergerak di bidang
+            <span class="highlight">inovatif</span> yang fokus pada pengembangan seni dengan
+            pendekatan digital yang modern. Kami menggabungkan keahlian seni kreatif
+            dengan kecanggihan teknologi digital untuk menciptakan pengalaman visual yang
+            <span class="highlight">menakjubkan</span>,
+            <span class="highlight">inspiratif</span>, dan
+            <span class="highlight">berkesan</span>.
+          </p>
+        </div>
+      </div>
+      <p class="footer1">sopansantun.co</p>
+    </div>
+
+    <div class="hal3">
+      <div class="kiri">
+        <img src="spn.png" alt="" />
+      </div>
+
+      <div class="content">
+        <div class="text-block">
+          <h1 class="title">Who</h1>
+          <h1 class="title">Choose </h1>
+          <h1 class="title">Us</h1>
+        </div>
+
+        <img src="tnya.png" class="tnya2" alt="" />
+
+        <div class="list-container">
+          <ul class="list-choose">
+            <li>
+              Kami menggabungkan keahlian <span class="highlight">Artistic</span> dengan teknologi digital untuk menghasilkan hasil yang <span class="highlight">delightful</span>.
+            </li>
+            <li>
+              Kami berkomitmen untuk menciptakan pengalaman visual yang <span class="highlight">Inspiring</span> dan <span class="highlight">Generate evergreen content</span>.
+            </li>
+            <li>
+              Kolaborasi <span class="highlight">Artist</span> dan pengembang teknologi kami menciptakan harmoni yang unik dan efektif.
+            </li>
+            <li>
+              Dengan fokus pada <span class="highlight">Digital Art</span>, kami merespons tren dan perubahan di dunia digital dengan cepat.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer1">sopansantun.co</p>
+    </div>
+
+    <div class="hal4">
+      <div class="kiri">
+        <img src="spn.png" alt="" />
+      </div>
+
+      <div class="title-container">
+        Our Service
+      </div>
+
+      <div class="content">
+        
+        <div class="service-card">
+          <img src="krs.png" alt="Desain Arsitektur dan Interior" />
+          <ul>
+            <li>Desain Arsitektur</li>
+            <li>Desain Interior</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <img src="pen.png" alt="Desain Grafis dan Branding" />
+          <ul>
+            <li>Desain Produk</li>
+            <li>Desain Grafis</li>
+            <li>Sosial media</li>
+            <li>Desain Ebook dan Publikasi Digital</li>
+            <li>Desain Logo dan Branding</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <img src="vr.png" alt="Augmented Reality dan Virtual Reality" />
+          <ul>
+            <li>Desain Augmented Reality (AR)</li>
+            <li>dan Virtual Reality (VR)</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <img src="tool.png" alt="Pengembangan Software" />
+          <ul>
+            <li>Pengembangan Software</li>
+            <li>Pengembangan situs web</li>
+            </ul>
+        </div>
+      </div>
+
+      <p class="footer1">sopansantun.co</p>
+    </div>
+  </body>
+</html>
